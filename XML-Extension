@@ -1,0 +1,8 @@
+<student>
+  <name>Ada</name>
+  <department>Cybersecurity</department>
+</student>
+
+import xml.etree.ElementTree as ET
+root = ET.fromstring(data)
+print(root.find('name').text)
